@@ -1,0 +1,54 @@
+# Python bytecode y cachés
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno con secretos
+.env
+.env.local
+*.env
+
+# Pero SÍ commiteamos el template
+!.env.example
+
+# Distribución / builds
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Cachés de herramientas
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Bases de datos locales
+*.sqlite3
+*.db
+
+# Logs
+*.log
+logs/
+
+# Archivos del OS
+.DS_Store
+Thumbs.db
+
+# Archivos del editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Datos del proyecto (uploads de usuarios en desarrollo)
+media/
+uploads/
